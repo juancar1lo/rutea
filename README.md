@@ -14,6 +14,10 @@ Permite explorar el relieve, crear y editar tracks y gestionar waypoints desde u
 - Gestión de tracks, waypoints, colecciones y proyectos.
 - Selección de distintas fuentes cartográficas y capas superpuestas.
 
+### Manual
+
+Consulta el [Manual abreviado de Rutea](MANUAL.md), con una guía de uso paso a paso e imágenes.
+
 ### Descargas
 
 Los instaladores y las versiones portables se publicarán en la sección Releases de este repositorio. Cada publicación indicará los archivos disponibles y sus novedades.
